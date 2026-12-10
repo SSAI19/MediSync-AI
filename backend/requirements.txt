@@ -1,0 +1,27 @@
+# MediSync AI backend - pinned for Python 3.12
+# Verified together: install, pip check, 6/6 tests, app startup, /api/health.
+# scikit-learn intentionally omitted: nothing imports it yet. Add it back
+# (pinned) only when a model actually needs it.
+
+# Web framework (starlette is pinned explicitly because FastAPI pulls it in)
+fastapi==0.165.2
+starlette==1.10.0
+uvicorn[standard]==0.55.0
+
+# Data validation and settings
+pydantic==2.14.4
+pydantic-settings==2.16.4
+
+# Database
+SQLAlchemy==2.1.10
+pg8000==1.31.8
+psycopg[binary]==3.3.10; sys_platform == "linux"
+
+# Analytics (numpy only; pandas is optional - the code falls back to numpy.
+# pandas has no 32-bit Windows wheel. If you use 64-bit Python and want it,
+# install it separately: pip install pandas==3.1.2)
+numpy==2.5.5
+
+# Testing (TestClient needs httpx)
+httpx==0.29.0
+pytest==9.2.0
