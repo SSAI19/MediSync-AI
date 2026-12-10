@@ -1,0 +1,666 @@
+{
+ "user": {
+  "id": 1,
+  "full_name": "Priya Venkatesh",
+  "email": "admin@medisync-tn.org",
+  "role": "Admin",
+  "facility_id": null,
+  "is_active": true
+ },
+ "health": {
+  "status": "ok",
+  "database": "connected",
+  "app_name": "MediSync AI",
+  "version": "0.2.0"
+ },
+ "facilities": {
+  "items": [
+   {
+    "facility_code": "TN-CHE-001",
+    "facility_name": "Cauvery Metro Medical Centre",
+    "facility_type": "Tertiary Care Hospital",
+    "address": "42 Anna Salai, Teynampet",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "latitude": 13.0827,
+    "longitude": 80.2707,
+    "contact_person": "Dr. Aravind Subramanian",
+    "contact_number": "+91-44-2815-4100",
+    "is_active": true,
+    "id": 1,
+    "created_at": "2026-12-07T12:54:33.199745",
+    "total_batches": 13,
+    "total_stock_units": 4065,
+    "expiring_soon_batches": 2,
+    "low_stock_batches": 0,
+    "total_inventory_value": 530642.8
+   },
+   {
+    "facility_code": "TN-CBE-002",
+    "facility_name": "Kovai Apex General Hospital",
+    "facility_type": "Regional Referral Hospital",
+    "address": "118 Avinashi Road, Peelamedu",
+    "city": "Coimbatore",
+    "state": "Tamil Nadu",
+    "latitude": 11.0168,
+    "longitude": 76.9558,
+    "contact_person": "Dr. Meenakshi Sundaram",
+    "contact_number": "+91-422-259-8200",
+    "is_active": true,
+    "id": 2,
+    "created_at": "2026-12-07T12:54:33.199752",
+    "total_batches": 13,
+    "total_stock_units": 9270,
+    "expiring_soon_batches": 1,
+    "low_stock_batches": 0,
+    "total_inventory_value": 389686.3
+   },
+   {
+    "facility_code": "TN-MDU-003",
+    "facility_name": "Vaigai District Specialty Clinic",
+    "facility_type": "Specialty & Trauma Clinic",
+    "address": "19 Alagar Kovil Main Road, Tallakulam",
+    "city": "Madurai",
+    "state": "Tamil Nadu",
+    "latitude": 9.9252,
+    "longitude": 78.1198,
+    "contact_person": "Dr. Karthikeyan Natarajan",
+    "contact_number": "+91-452-253-6400",
+    "is_active": true,
+    "id": 3,
+    "created_at": "2026-12-07T12:54:33.199753",
+    "total_batches": 11,
+    "total_stock_units": 5264,
+    "expiring_soon_batches": 3,
+    "low_stock_batches": 0,
+    "total_inventory_value": 318940.6
+   }
+  ],
+  "total": 5,
+  "limit": 100,
+  "offset": 0
+ },
+ "summary": {
+  "total_facilities": 5,
+  "total_medicines": 15,
+  "total_batches": 60,
+  "total_stock_units": 26187,
+  "total_inventory_value": 2345853.3,
+  "expired_batches": 0,
+  "expiring_within_30_days": 9,
+  "expiring_within_90_days": 13,
+  "low_stock_batches": 1,
+  "active_incoming_shipments": 4,
+  "cold_chain_excursions": 4,
+  "unread_notifications": 4,
+  "pending_transfer_proposals": 2,
+  "pending_procurement_recommendations": 0,
+  "stock_by_facility": [
+   {
+    "facility_id": 2,
+    "facility_code": "TN-CBE-002",
+    "facility_name": "Kovai Apex General Hospital",
+    "total_units": 9270,
+    "batch_count": 13,
+    "expiring_soon_count": 1,
+    "low_stock_count": 0,
+    "inventory_value": 389686.3
+   },
+   {
+    "facility_id": 3,
+    "facility_code": "TN-MDU-003",
+    "facility_name": "Vaigai District Specialty Clinic",
+    "total_units": 5264,
+    "batch_count": 11,
+    "expiring_soon_count": 3,
+    "low_stock_count": 0,
+    "inventory_value": 318940.6
+   },
+   {
+    "facility_id": 4,
+    "facility_code": "TN-TRY-004",
+    "facility_name": "Rockfort Community Health Hub",
+    "total_units": 4163,
+    "batch_count": 12,
+    "expiring_soon_count": 1,
+    "low_stock_count": 0,
+    "inventory_value": 571006.0
+   },
+   {
+    "facility_id": 1,
+    "facility_code": "TN-CHE-001",
+    "facility_name": "Cauvery Metro Medical Centre",
+    "total_units": 4065,
+    "batch_count": 13,
+    "expiring_soon_count": 2,
+    "low_stock_count": 1,
+    "inventory_value": 530642.8
+   },
+   {
+    "facility_id": 5,
+    "facility_code": "TN-SLM-005",
+    "facility_name": "Yercaud Foothills Medical Center",
+    "total_units": 3425,
+    "batch_count": 11,
+    "expiring_soon_count": 2,
+    "low_stock_count": 0,
+    "inventory_value": 535577.6
+   }
+  ],
+  "stock_by_category": [
+   {
+    "category": "Antibiotic",
+    "total_units": 6555,
+    "batch_count": 8
+   },
+   {
+    "category": "Analgesic",
+    "total_units": 6131,
+    "batch_count": 8
+   },
+   {
+    "category": "Endocrinology",
+    "total_units": 4043,
+    "batch_count": 8
+   },
+   {
+    "category": "IV Fluid",
+    "total_units": 2330,
+    "batch_count": 4
+   },
+   {
+    "category": "Cardiovascular",
+    "total_units": 1801,
+    "batch_count": 8
+   },
+   {
+    "category": "Vaccine",
+    "total_units": 1674,
+    "batch_count": 8
+   },
+   {
+    "category": "Gastrointestinal",
+    "total_units": 1655,
+    "batch_count": 4
+   },
+   {
+    "category": "Respiratory",
+    "total_units": 855,
+    "batch_count": 4
+   },
+   {
+    "category": "Maternal Care",
+    "total_units": 611,
+    "batch_count": 4
+   },
+   {
+    "category": "Emergency",
+    "total_units": 532,
+    "batch_count": 4
+   }
+  ]
+ },
+ "consumption": {
+  "daily_totals": [
+   {
+    "consumption_date": "2026-09-08",
+    "total_consumed": 913
+   },
+   {
+    "consumption_date": "2026-09-09",
+    "total_consumed": 926
+   },
+   {
+    "consumption_date": "2026-09-10",
+    "total_consumed": 893
+   },
+   {
+    "consumption_date": "2026-09-11",
+    "total_consumed": 880
+   },
+   {
+    "consumption_date": "2026-09-12",
+    "total_consumed": 703
+   },
+   {
+    "consumption_date": "2026-09-13",
+    "total_consumed": 718
+   },
+   {
+    "consumption_date": "2026-09-14",
+    "total_consumed": 914
+   },
+   {
+    "consumption_date": "2026-09-15",
+    "total_consumed": 972
+   },
+   {
+    "consumption_date": "2026-09-16",
+    "total_consumed": 923
+   },
+   {
+    "consumption_date": "2026-09-17",
+    "total_consumed": 899
+   },
+   {
+    "consumption_date": "2026-09-18",
+    "total_consumed": 869
+   },
+   {
+    "consumption_date": "2026-09-19",
+    "total_consumed": 679
+   },
+   {
+    "consumption_date": "2026-09-20",
+    "total_consumed": 695
+   },
+   {
+    "consumption_date": "2026-09-21",
+    "total_consumed": 913
+   }
+  ],
+  "records": [
+   {
+    "id": 6750,
+    "facility_id": 5,
+    "facility_code": "TN-SLM-005",
+    "facility_name": "Yercaud Foothills Medical Center",
+    "medicine_id": 15,
+    "medicine_code": "MED-TET-015",
+    "medicine_name": "Tetanus Toxoid 0.5mL",
+    "consumption_date": "2026-12-06",
+    "quantity_consumed": 5,
+    "created_at": "2026-12-07T12:54:34.415522"
+   },
+   {
+    "id": 6749,
+    "facility_id": 5,
+    "facility_code": "TN-SLM-005",
+    "facility_name": "Yercaud Foothills Medical Center",
+    "medicine_id": 14,
+    "medicine_code": "MED-OXY-014",
+    "medicine_name": "Oxytocin 10 IU",
+    "consumption_date": "2026-12-06",
+    "quantity_consumed": 5,
+    "created_at": "2026-12-07T12:54:34.415521"
+   },
+   {
+    "id": 6748,
+    "facility_id": 5,
+    "facility_code": "TN-SLM-005",
+    "facility_name": "Yercaud Foothills Medical Center",
+    "medicine_id": 13,
+    "medicine_code": "MED-RAB-013",
+    "medicine_name": "Anti-Rabies Vaccine",
+    "consumption_date": "2026-12-06",
+    "quantity_consumed": 4,
+    "created_at": "2026-12-07T12:54:34.415521"
+   },
+   {
+    "id": 6747,
+    "facility_id": 5,
+    "facility_code": "TN-SLM-005",
+    "facility_name": "Yercaud Foothills Medical Center",
+    "medicine_id": 12,
+    "medicine_code": "MED-MOR-012",
+    "medicine_name": "Morphine Sulfate 10mg",
+    "consumption_date": "2026-12-06",
+    "quantity_consumed": 5,
+    "created_at": "2026-12-07T12:54:34.415520"
+   },
+   {
+    "id": 6746,
+    "facility_id": 5,
+    "facility_code": "TN-SLM-005",
+    "facility_name": "Yercaud Foothills Medical Center",
+    "medicine_id": 11,
+    "medicine_code": "MED-OND-011",
+    "medicine_name": "Ondansetron 4mg IV",
+    "consumption_date": "2026-12-06",
+    "quantity_consumed": 8,
+    "created_at": "2026-12-07T12:54:34.415520"
+   },
+   {
+    "id": 6745,
+    "facility_id": 5,
+    "facility_code": "TN-SLM-005",
+    "facility_name": "Yercaud Foothills Medical Center",
+    "medicine_id": 10,
+    "medicine_code": "MED-HEP-010",
+    "medicine_name": "Heparin Sodium 5000U",
+    "consumption_date": "2026-12-06",
+    "quantity_consumed": 6,
+    "created_at": "2026-12-07T12:54:34.415519"
+   },
+   {
+    "id": 6744,
+    "facility_id": 5,
+    "facility_code": "TN-SLM-005",
+    "facility_name": "Yercaud Foothills Medical Center",
+    "medicine_id": 9,
+    "medicine_code": "MED-NSL-009",
+    "medicine_name": "Normal Saline 0.9%",
+    "consumption_date": "2026-12-06",
+    "quantity_consumed": 17,
+    "created_at": "2026-12-07T12:54:34.415519"
+   },
+   {
+    "id": 6743,
+    "facility_id": 5,
+    "facility_code": "TN-SLM-005",
+    "facility_name": "Yercaud Foothills Medical Center",
+    "medicine_id": 8,
+    "medicine_code": "MED-ENO-008",
+    "medicine_name": "Enoxaparin 40mg",
+    "consumption_date": "2026-12-06",
+    "quantity_consumed": 4,
+    "created_at": "2026-12-07T12:54:34.415518"
+   },
+   {
+    "id": 6742,
+    "facility_id": 5,
+    "facility_code": "TN-SLM-005",
+    "facility_name": "Yercaud Foothills Medical Center",
+    "medicine_id": 7,
+    "medicine_code": "MED-ALB-007",
+    "medicine_name": "Salbutamol 100mcg",
+    "consumption_date": "2026-12-06",
+    "quantity_consumed": 5,
+    "created_at": "2026-12-07T12:54:34.415518"
+   },
+   {
+    "id": 6741,
+    "facility_id": 5,
+    "facility_code": "TN-SLM-005",
+    "facility_name": "Yercaud Foothills Medical Center",
+    "medicine_id": 6,
+    "medicine_code": "MED-MET-006",
+    "medicine_name": "Metformin 850mg",
+    "consumption_date": "2026-12-06",
+    "quantity_consumed": 15,
+    "created_at": "2026-12-07T12:54:34.415517"
+   },
+   {
+    "id": 6740,
+    "facility_id": 5,
+    "facility_code": "TN-SLM-005",
+    "facility_name": "Yercaud Foothills Medical Center",
+    "medicine_id": 5,
+    "medicine_code": "MED-PAR-005",
+    "medicine_name": "Paracetamol 500mg",
+    "consumption_date": "2026-12-06",
+    "quantity_consumed": 23,
+    "created_at": "2026-12-07T12:54:34.415516"
+   },
+   {
+    "id": 6739,
+    "facility_id": 5,
+    "facility_code": "TN-SLM-005",
+    "facility_name": "Yercaud Foothills Medical Center",
+    "medicine_id": 4,
+    "medicine_code": "MED-CEF-004",
+    "medicine_name": "Ceftriaxone 1g IV",
+    "consumption_date": "2026-12-06",
+    "quantity_consumed": 5,
+    "created_at": "2026-12-07T12:54:34.415516"
+   },
+   {
+    "id": 6738,
+    "facility_id": 5,
+    "facility_code": "TN-SLM-005",
+    "facility_name": "Yercaud Foothills Medical Center",
+    "medicine_id": 3,
+    "medicine_code": "MED-EPI-003",
+    "medicine_name": "Epinephrine 0.3mg",
+    "consumption_date": "2026-12-06",
+    "quantity_consumed": 4,
+    "created_at": "2026-12-07T12:54:34.415515"
+   },
+   {
+    "id": 6737,
+    "facility_id": 5,
+    "facility_code": "TN-SLM-005",
+    "facility_name": "Yercaud Foothills Medical Center",
+    "medicine_id": 2,
+    "medicine_code": "MED-INS-002",
+    "medicine_name": "Insulin Glargine 100U/mL",
+    "consumption_date": "2026-12-06",
+    "quantity_consumed": 3,
+    "created_at": "2026-12-07T12:54:34.415515"
+   }
+  ],
+  "total_records": 6750,
+  "total_consumed_units": 75735,
+  "average_daily_consumption": 841.5,
+  "limit": 100,
+  "offset": 0
+ },
+ "batches": {
+  "items": [
+   {
+    "facility_id": 3,
+    "medicine_id": 4,
+    "batch_number": "BN-MDU-CEF-EXP",
+    "manufacturing_date": "2026-01-01",
+    "expiry_date": "2026-12-23",
+    "received_date": "2026-01-19",
+    "initial_quantity": 900,
+    "available_quantity": 720,
+    "reserved_quantity": 0,
+    "unit_cost": 85.0,
+    "storage_location": "Reserve Rack R3",
+    "batch_status": "EXPIRING_SOON",
+    "id": 4,
+    "facility_code": "TN-MDU-003",
+    "facility_name": "Vaigai District Specialty Clinic",
+    "medicine_code": "MED-CEF-004",
+    "medicine_name": "Ceftriaxone 1g IV",
+    "generic_name": "Ceftriaxone Sodium",
+    "medicine_category": "Antibiotic",
+    "unit_of_measure": "vials",
+    "requires_cold_chain": false,
+    "minimum_stock_level": 180,
+    "safety_stock_level": 260,
+    "standard_supplier_lead_time": 6,
+    "days_until_expiry": 16,
+    "expiry_status": "EXPIRING_SOON",
+    "stock_status": "ADEQUATE",
+    "total_value": 61200.0,
+    "created_at": "2026-12-07T12:54:34.294313",
+    "updated_at": "2026-12-07T12:54:34.294313"
+   },
+   {
+    "facility_id": 2,
+    "medicine_id": 1,
+    "batch_number": "BN-TN-2026-100",
+    "manufacturing_date": "2026-09-24",
+    "expiry_date": "2026-12-29",
+    "received_date": "2026-10-12",
+    "initial_quantity": 577,
+    "available_quantity": 475,
+    "reserved_quantity": 33,
+    "unit_cost": 12.5,
+    "storage_location": "Dispensing Bay B2",
+    "batch_status": "ACTIVE",
+    "id": 6,
+    "facility_code": "TN-CBE-002",
+    "facility_name": "Kovai Apex General Hospital",
+    "medicine_code": "MED-AMX-001",
+    "medicine_name": "Amoxicillin 500mg",
+    "generic_name": "Amoxicillin Trihydrate",
+    "medicine_category": "Antibiotic",
+    "unit_of_measure": "capsules",
+    "requires_cold_chain": false,
+    "minimum_stock_level": 350,
+    "safety_stock_level": 500,
+    "standard_supplier_lead_time": 7,
+    "days_until_expiry": 22,
+    "expiry_status": "EXPIRING_SOON",
+    "stock_status": "ADEQUATE",
+    "total_value": 5937.5,
+    "created_at": "2026-12-07T12:54:34.294315",
+    "updated_at": "2026-12-07T12:54:34.294315"
+   },
+   {
+    "facility_id": 5,
+    "medicine_id": 3,
+    "batch_number": "BN-TN-2026-106",
+    "manufacturing_date": "2026-07-17",
+    "expiry_date": "2026-12-29",
+    "received_date": "2026-08-04",
+    "initial_quantity": 160,
+    "available_quantity": 143,
+    "reserved_quantity": 9,
+    "unit_cost": 950.0,
+    "storage_location": "Main Vault A1",
+    "batch_status": "ACTIVE",
+    "id": 12,
+    "facility_code": "TN-SLM-005",
+    "facility_name": "Yercaud Foothills Medical Center",
+    "medicine_code": "MED-EPI-003",
+    "medicine_name": "Epinephrine 0.3mg",
+    "generic_name": "Epinephrine",
+    "medicine_category": "Emergency",
+    "unit_of_measure": "units",
+    "requires_cold_chain": false,
+    "minimum_stock_level": 80,
+    "safety_stock_level": 120,
+    "standard_supplier_lead_time": 5,
+    "days_until_expiry": 22,
+    "expiry_status": "EXPIRING_SOON",
+    "stock_status": "ADEQUATE",
+    "total_value": 135850.0,
+    "created_at": "2026-12-07T12:54:34.294321",
+    "updated_at": "2026-12-07T12:54:34.294321"
+   }
+  ],
+  "total": 60,
+  "limit": 8,
+  "offset": 0
+ },
+ "shipments": {
+  "items": [
+   {
+    "id": 5,
+    "facility_id": 4,
+    "facility_code": "TN-TRY-004",
+    "facility_name": "Rockfort Community Health Hub",
+    "medicine_id": 13,
+    "medicine_code": "MED-RAB-013",
+    "medicine_name": "Anti-Rabies Vaccine",
+    "standard_supplier_lead_time": 8,
+    "batch_number": "BN-TRY-RAB-905",
+    "expected_quantity": 180,
+    "expected_arrival_date": "2026-12-05",
+    "actual_arrival_date": "2026-12-05",
+    "supplier_name": "Bharat Biologics Distributors",
+    "shipment_status": "RECEIVED",
+    "created_at": "2026-12-07T12:54:34.484244"
+   },
+   {
+    "id": 3,
+    "facility_id": 2,
+    "facility_code": "TN-CBE-002",
+    "facility_name": "Kovai Apex General Hospital",
+    "medicine_id": 5,
+    "medicine_code": "MED-PAR-005",
+    "medicine_name": "Paracetamol 500mg",
+    "standard_supplier_lead_time": 3,
+    "batch_number": "BN-CBE-PAR-903",
+    "expected_quantity": 1500,
+    "expected_arrival_date": "2026-12-09",
+    "actual_arrival_date": null,
+    "supplier_name": "Southern Pharma Logistics",
+    "shipment_status": "IN_TRANSIT",
+    "created_at": "2026-12-07T12:54:34.484242"
+   },
+   {
+    "id": 4,
+    "facility_id": 3,
+    "facility_code": "TN-MDU-003",
+    "facility_name": "Vaigai District Specialty Clinic",
+    "medicine_id": 3,
+    "medicine_code": "MED-EPI-003",
+    "medicine_name": "Epinephrine 0.3mg",
+    "standard_supplier_lead_time": 5,
+    "batch_number": "BN-MDU-EPI-904",
+    "expected_quantity": 120,
+    "expected_arrival_date": "2026-12-11",
+    "actual_arrival_date": null,
+    "supplier_name": "Apex Lifesciences TN",
+    "shipment_status": "SCHEDULED",
+    "created_at": "2026-12-07T12:54:34.484243"
+   }
+  ],
+  "total": 5,
+  "limit": 20,
+  "offset": 0
+ },
+ "medicines": {
+  "items": [
+   {
+    "medicine_code": "MED-AMX-001",
+    "medicine_name": "Amoxicillin 500mg",
+    "generic_name": "Amoxicillin Trihydrate",
+    "category": "Antibiotic",
+    "dosage_form": "Capsule",
+    "strength": "500mg",
+    "unit_of_measure": "capsules",
+    "requires_cold_chain": false,
+    "minimum_stock_level": 350,
+    "safety_stock_level": 500,
+    "standard_supplier_lead_time": 7,
+    "id": 1,
+    "created_at": "2026-12-07T12:54:34.206692",
+    "total_available_units": 4765,
+    "total_reserved_units": 43,
+    "batch_count": 4,
+    "facilities_stocking": 2,
+    "nearest_expiry_date": "2026-12-29"
+   },
+   {
+    "medicine_code": "MED-RAB-013",
+    "medicine_name": "Anti-Rabies Vaccine",
+    "generic_name": "Purified Chick Embryo Cell",
+    "category": "Vaccine",
+    "dosage_form": "Vial",
+    "strength": "2.5 IU",
+    "unit_of_measure": "vials",
+    "requires_cold_chain": true,
+    "minimum_stock_level": 90,
+    "safety_stock_level": 140,
+    "standard_supplier_lead_time": 8,
+    "id": 13,
+    "created_at": "2026-12-07T12:54:34.206705",
+    "total_available_units": 746,
+    "total_reserved_units": 40,
+    "batch_count": 4,
+    "facilities_stocking": 3,
+    "nearest_expiry_date": "2026-12-29"
+   },
+   {
+    "medicine_code": "MED-CEF-004",
+    "medicine_name": "Ceftriaxone 1g IV",
+    "generic_name": "Ceftriaxone Sodium",
+    "category": "Antibiotic",
+    "dosage_form": "Vial",
+    "strength": "1g",
+    "unit_of_measure": "vials",
+    "requires_cold_chain": false,
+    "minimum_stock_level": 180,
+    "safety_stock_level": 260,
+    "standard_supplier_lead_time": 6,
+    "id": 4,
+    "created_at": "2026-12-07T12:54:34.206700",
+    "total_available_units": 1790,
+    "total_reserved_units": 71,
+    "batch_count": 4,
+    "facilities_stocking": 4,
+    "nearest_expiry_date": "2026-12-23"
+   }
+  ],
+  "total": 15,
+  "limit": 100,
+  "offset": 0
+ }
+}
